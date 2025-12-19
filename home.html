@@ -1,0 +1,37 @@
+<!DOCTYPE html>>
+<html>
+    <head>
+        <title>login</title>
+    </head>
+    <style>
+        body{
+            background-color: rgb(202, 166, 235);
+        }
+        .container{
+            background-color: rgb(235, 212, 245);
+            margin-left:400px;
+            margin-right:400px;
+            margin-top:200px;
+            padding:50px;
+            border-radius:50px;
+            box-shadow:0px 4px 15px rgba(0,0,0,0.3);
+
+        }
+    </style>
+    <body>
+        <div class="container">
+        <form action="/login" method="POST">
+            <h1 style="text-align: center;">login</h1>
+            <label>email</label>
+            <br>
+            <input type="email" id="email" name="email" style="width:600px;display: block;padding-top:10px;">
+            <br>
+            <label>password</label>
+            <br>
+            <input type="password" id="password" name="password" style="width:600px;display: block;padding-top:10px;">
+            <br>
+            <button style="display:block;margin: 0 auto;">submit</button>
+        </form>
+        </div>
+    </body>
+</html>

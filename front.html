@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction</title>
+    <style>
+        body{
+            background-color: rgb(188, 154, 219);
+        }
+        .container{
+            background-color: rgb(232, 216, 229);
+            margin-left:400px;
+            margin-right:400px;
+            margin-top:50px;
+            padding-top:50px;
+            padding-bottom:50px;
+            border-radius:50px;
+            box-shadow:0px 4px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <form action="/predict" method="POST">
+
+        <h2 style="text-align: center;">Heart Disease Prediction</h2>
+
+        <label style="margin-left:100px;">Name</label>
+        <input type="text" name="name" style="margin-left:100px;width:500px;" required>
+
+        <label style="margin-left:100px;">Age</label>
+        <input type="number" name="age" style="margin-left:100px;width:500px;" required>
+
+        <label style="margin-left:100px;">Sex</label>
+        <select name="sex" style="margin-left:100px;width:500px;">
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label style="margin-left:100px;">BP</label>
+        <input type="number" name="bp" style="margin-left:100px;width:500px;" required>
+
+        <label style="margin-left:100px;">Cholesterol</label>
+        <input type="number" name="ch" style="margin-left:100px;width:500px;" required>
+
+        <label style="margin-left:100px;">Max Heart Rate</label>
+        <input type="number" name="m" style="margin-left:100px;width:500px;">
+
+        <label style="margin-left:100px;">Depression in ST</label>
+        <input type="number" name="st_dep" style="margin-left:100px;width:500px;">
+
+        <label style="margin-left:100px;">Chest Pain</label>
+        <input type="number" name="cht" style="margin-left:100px;width:500px;">
+
+        <label style="margin-left:100px;">Fasting Sugar</label>
+        <select name="fb" style="margin-left:100px;width:500px;">
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <label style="margin-left:100px;">Slope of ST</label>
+        <input type="number" name="sl" style="margin-left:100px;width:500px;">
+
+        <label style="margin-left:100px;">Number of Vessels Fluro</label>
+        <input type="number" name="v" style="margin-left:100px;width:500px;">
+
+        <label style="margin-left:100px;">ST Depression</label>
+        <input type="number" name="s" style="margin-left:100px;width:500px;">
+
+        <label style="margin-left:100px;">Exercise Angina</label>
+        <select name="ex" style="margin-left:100px;width:500px;">
+            <option>yes</option>
+            <option>no</option>
+        </select>
+
+        <label style="margin-left:100px;">EKG Results</label>
+        <select name="ek" style="margin-left:100px;width:500px;">
+            <option value="0">Normal</option>
+            <option value="1">ST-T wave abnormality</option>
+            <option value="2">Left ventricular hypertrophy</option>
+        </select>
+
+        <button type="submit" style="display:block;margin:20px auto;">Submit</button>
+
+    </form>
+
+</div>
+</body>
+</html>
